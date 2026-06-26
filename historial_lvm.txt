@@ -1,0 +1,48 @@
+    1  pwd
+    2  sudo fdisk -l
+    3  vagrant halt
+    4  exit
+    5  git clone https://github.com/carpiolautaro53-lab/TP2_Carpio_Lautaro.git
+    6  cd TP2_Carpio_Lautaro/
+    7  CD
+    8  cd
+    9  exit
+   10  sudo fdisk -l
+   11  sudo fdisk /dev/sdd
+   12  sudo fdisk -l
+   13  free
+   14  free -h
+   15  sudo mkswap /dev/ssd1
+   16  sudo mkswap /dev/sdd1
+   17  free -h
+   18  sudo swapon /dev/sdd1
+   19  free -h
+   20  swapon -s
+   21  cat /proc/swaps
+   22  sudo fdisk /dev/sdc
+   23  sudo wipefs -a /dev/sdc1
+   24  sudo pvcreate /dev/sdd2 /dev/sdd3 /dev/sdd5 /dev/sdd6 /dev/sdc1 /dev/sdc2
+   25  sudo pvs
+   26  sudo vgcreate vg_datos /dev/sdc1 /dev/sdd2
+   27  sudo vgs
+   28  sudo pvs
+   29  sudo vgcreate vg_web /dev/sdc2
+   30  sudo pvs
+   31  sudo lvcreate -L 1G vg_web -n lv_web1
+   32  sudo lvcreate -L 512M vg_web -n lv_web2
+   33  sudo lvcreate -L 512M vg_web -n lv_web3
+   34  sudo lvs
+   35  sudo pvs
+   36  sudo fdisk -I
+   37  sudo fdisk -l
+   38  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web1
+   39  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web2
+   40  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web3
+   41  sudo pvs
+   42  sudo fdisk -l
+   43  ls -l
+   44  cd TP2_Carpio_Lautaro/
+   45  sudo pvs > pvs.txt
+   46  sudo vgs > vgs.txt
+   47  sudo lvs > lvs.txt
+   48  history > historial_lvm.txt
